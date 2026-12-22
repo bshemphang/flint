@@ -1,12 +1,8 @@
 # Flint
 
-[![make.fun](https://make.fun/badge/csv-reader-speed-01-run-20261121.svg)](https://make.fun/bounty/csv-reader-speed-01-run-20261121)
-[![rank](https://make.fun/badge/csv-reader-speed-01-run-20261121/bshemphang/flint/rank.svg)](https://make.fun/bounty/csv-reader-speed-01-run-20261121)
-[![reward](https://make.fun/badge/csv-reader-speed-01-run-20261121/bshemphang/flint/reward.svg)](https://make.fun/bounty/csv-reader-speed-01-run-20261121)
-
 Flint is a fast drop-in for csv-reader 1.0.0, entered in
-[Read broken CSV files faster, 21 November 2026](https://make.fun/bounty/csv-reader-speed-01-run-20261121)
-on make.fun. It returns exactly the answer csv-reader 1.0.0 returns for every
+Read broken CSV files faster, 21 November 2026
+in the competition. It returns exactly the answer csv-reader 1.0.0 returns for every
 input: `{columns, rows, errors}` for `{text, header}`, including every broken
 row rule (stray CR, unterminated quotes, quote junk, short and long rows,
 BOM, CRLF, empty lines, quoted line breaks).
